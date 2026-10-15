@@ -32,3 +32,9 @@
 - [Cycle Paintings](https://modrinth.com/mod/cycle-paintings)
 - [Reconnectible Chains](https://modrinth.com/mod/reconnectible-chains)
 - [Sit](https://modrinth.com/mod/bl4cks-sit)
+
+<div align="center">
+
+[![Kinetic Hosting](https://github.com/Fyoncle/Elysium-Days/blob/main/kinetic_banner.png?raw=true)](https://billing.kinetichosting.com/aff.php?aff=1616)
+
+</div>
